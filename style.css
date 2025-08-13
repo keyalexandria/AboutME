@@ -1,0 +1,56 @@
+body {
+    background: linear-gradient(to right, 
+  #FF007F 0%, 
+  #FF007F 45%, 
+  #00FF00 55%, 
+  #00FF00 100%);
+
+    font-family: Arial, sans-serif;
+}
+h1 {
+    color:black;
+    text-align: center;
+}
+p { text-indent: 1em; margin: 0 }
+.gallery {
+  display: flex;
+  justify-content: center; 
+  flex-wrap: wrap;        
+  padding: 20px;
+}
+h2{
+    color:black;
+    text-align:center;
+}
+h3 {
+    color: black;
+    text-align: center;
+}
+h4{
+    color: black;
+    text-align: center;
+}
+h5 {
+    color: black;
+    text-align: center;
+    text-size-adjust: 50%;
+}
+
+figure {
+  text-align: center;
+  width: 200px; 
+  margin: 0;
+}
+
+figure img {
+  width: 100%;    
+  border-radius: 10px; 
+}
+
+figcaption {
+  font-style: italic;
+  margin-top: 5px;
+}
+
+ 
+  
